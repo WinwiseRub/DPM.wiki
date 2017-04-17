@@ -1,0 +1,3 @@
+Uncompressed file, avec click on install.exe
+Configure params.txt
+ect ...
